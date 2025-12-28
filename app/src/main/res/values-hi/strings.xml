@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Instagram Clone</string>
+    <string name="select_your_language">अपनी भाषा का चयन करें</string>
+    <string name="username_email_mobile_number">उपयोगकर्ता नाम, ईमेल या मोबाइल नंबर</string>
+    <string name="password">पासवर्ड</string>
+</resources>

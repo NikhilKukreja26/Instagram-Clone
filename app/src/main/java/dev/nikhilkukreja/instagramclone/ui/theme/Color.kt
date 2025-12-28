@@ -2,9 +2,10 @@ package dev.nikhilkukreja.instagramclone.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val InstaBlue = Color(0xFF0095F6)
+//0162df
+val InstaBlue = Color(0xFF0063df)
 
-val InstaDarkBackground = Color(0xFF000000)
+val InstaDarkBackground = Color(0xFF132025)
 val InstaLightBackground = Color(0xFFFFFFFF)
 
 val InstaWhiteText = Color(0xFFFFFFFF)
