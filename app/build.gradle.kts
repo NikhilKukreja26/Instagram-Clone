@@ -46,6 +46,10 @@ android {
     buildFeatures {
         compose = true
     }
+
+    androidResources{
+        generateLocaleConfig = true
+    }
 }
 
 dependencies {
@@ -60,6 +64,7 @@ dependencies {
     implementation(libs.hilt.android)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.androidx.compose.material.icons.extended)
+    implementation(libs.androidx.appcompat)
     ksp(libs.hilt.android.compiler)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.hilt.navigation.compose)
